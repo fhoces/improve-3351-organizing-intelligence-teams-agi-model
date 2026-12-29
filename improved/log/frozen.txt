@@ -1,0 +1,88 @@
+FROZEN NOTE, study 3351, "Organizing Intelligence" (Imas, Koh, Legg), arXiv 2611.05417 version 1 (31 October 2026), 108 pages.
+Written before any run of our code. Never changed afterwards; later lines are added below with their own clock.
+
+1. MAIN NUMBER AND ITS PLACE
+Worked example, minimal AGI regime (AI task skills theta = 59/35, AI coordination 547/700), outside option 1/4:
+the specialist wage, printed 2.90072 in Table 4 (Appendix E.4, page 106 of the PDF) and 2.90 in Section 2.3 (page 11), Figure 4 column 1.
+Same snapshot, side numbers: coordinator wage 1.29801; specialists employed 12; coordinators employed 2 (Table 4), so all 14 people
+employed (text, Section 2.3). Pure-AI firm size 7.00654, output per copy 4.94775, unit cost 0.202112; human firm in the deep market with
+both coordinators and 5.13592 specialists; 6.86408 specialists across AI firms; niche AI-only activity 1.88246 (E.4); niche output 65.259,
+niche internal price .202112, niche demand price .202112 (Table 4).
+Human-only benchmark (before AI): specialist wage 4.15 and coordinator wage 2.41 (Section 2.2, Figure 2; E.3), marginal products at size
+seven 13.828 and 8.034 (E.3); preferred size 7.00654 (E.1, E.3).
+Runner-up (cheap): between-firm displacement threshold, AI coordination where 4 G(y) = 5 G(0.75), printed 0.85210100 (E.5, Figure 8b),
+specialist employment 12 below and 0 above.
+
+2. MATCH RULE (the brief's full rule, in its words)
+Within 4 percent in levels and the same direction; AND, when the number has one or two digits or the band would also pass a wrong variant
+or "no effect", it must round to the printed digits. Both conditions hold together. A number that rounds to the printed one but lies
+outside the 4 percent band is a miss.
+Rounding applies to the main number: the 4 percent band around 2.90072 is 2.785 to 3.017, and a plausible wrong variant (the specialist
+marginal product without the coordination term log(1+m)(y* - z) of E.2) lies inside it (we know this from reading the formula, see 6).
+So the main number must round to the printed digits of Table 4: |ours - 2.90072| < 0.000005. The text's 2.90 then holds as well.
+Side numbers: the same rule, rounding to the digits as printed (Table 4 and E.4 digits; 4.15 and 2.41 to two decimals; 0.85210100 to
+eight decimals). Counts (12, 2, 14) must equal the printed count within 1e-6. A side number that misses keeps the level and is reported
+as a miss (project lead's answer on 3404).
+
+3. INPUTS (all assumptions of the authors, no data)
+Typed from the paper into inputs/parameters.tsv and inputs/table1.tsv (the code reads them; no value is typed into code/):
+Table 1 (page 4): coder skills (9,1), coordination 3/4, supply 6; writer (1,9), 3/4, 6; coordinator (1,1), 0.97, 2.
+Section 2.1 (pages 4 to 6): competence L = harmonic mean of mean task skills; F/m = L exp(phi m/(1+m)) (1+m)^z / (1+m), phi = 7/4;
+outside option 1/4; compute cost r = 1 per copy; inverse demand P(Q) = 0.3 (1 - Q/(200 N)), niche N = 1, deep N -> infinity.
+E.1: minimal AGI theta = mean standalone competence of the 14 humans (59/35), AI coordination = mean human coordination (547/700),
+computed by our code from Table 1 (weighted by supply over the 14 people).
+No download. No data. Level rule frozen by the lead: every value is an assumption of the authors, so a match gives 7 (scale answer 54;
+precedent row 52); if any value turns out to come from data or unpublished work, 6 on a match; a miss gives 5.
+
+4. METHOD (E.2, our reading) AND OPEN CHOICES
+a) Deep-market price with AI coordination below one: p = unit cost of the best pure-AI firm = r / max_m (F(m)/m). Our code finds the
+   best size by numerical maximization (scipy minimize_scalar, bounded on [1e-6, 1e4], xatol 1e-12), not from the closed form; the closed
+   form m*(z) = phi/(1-z) - 1 and G(z) of E.1 are used only in test/.
+b) Humans in the deep-market limit: each person either takes the outside option 1/4, or works at an infinitesimal share inside pure-AI
+   firms (value p D_yF at the pure-AI firm, the full marginal product of E.2), or works in a finite firm recipe (counts of coders,
+   writers, coordinators, AI copies) with a fractional activity weight (E.2). Surplus maximized: sum over recipes of a [p F - r k] plus
+   the linear values of people outside finite firms, subject to the supplies of Table 1. One finite recipe is optimized (SLSQP,
+   ftol 1e-15, 40 starts from a fixed seed 3351, best kept). Choice: one finite recipe, because E.4 describes one human firm; the
+   entry check (d) tests whether any other recipe would earn a profit at the resulting wages.
+c) Wages: the dual values. A type that works in a finite firm earns p D_yF there; a type in AI firms earns p D_yF at the pure-AI firm;
+   a type at the outside option earns 1/4. Where a type works in two places, both values are reported and must agree within 1e-6.
+d) Entry check: at price p, wages from (c) and r = 1, maximize profit per input [p F(n) - sum w n] / sum n over all firms with any
+   counts of the four kinds (SLSQP, 200 starts, seed 3351). Pass: largest gain per input below 1e-6 (the paper reports below 1e-10;
+   our tolerance is looser and frozen here).
+e) Niche market: priced at the same unit cost when a complete best-size pure-AI firm fits in niche output; niche output from
+   P(Q) = p with N = 1; AI activity = niche output / output of one best-size AI firm.
+f) Human-only benchmark: same problem without AI (no AI copies, no AI firms), price 0.3 (E.3: deep demand price tends to 0.3 with
+   bounded human output). Reported two ways: (i) our solver with fractional activities (frozen as the value tested against 4.15 and
+   2.41); (ii) the marginal products at size exactly seven with the 3:3:1 team of E.3 (tested against 13.828 and 8.034).
+g) Runner-up: root of 4 G(y) = 5 G(0.75) with G computed by numerical maximization of the per-worker scale factor, brentq on
+   [0.76, 0.99], xtol 1e-14.
+h) Floating point double precision throughout.
+
+5. TESTS THAT MUST FAIL (planted errors, each in a copy of code/, before finishing)
+P1 wrong first-order condition: the marginal product without the coordination term log(1+m)(y* - z).
+P2 wrong entry check: the entry search limited to pure-AI entrants (must fail the test that a deliberately low specialist wage, 2.5,
+   is detected as a profitable entry).
+P3 wrong aggregation over the 14 people: population means of competence and coordination taken over the three roles unweighted.
+Also: marginal products by the printed formula against finite differences of F (catches a wrong formula).
+
+6. WHAT I HAD SEEN BEFORE WRITING THIS
+I read Section 2 and Appendix E, Table 4 and the score line (which says the printed formulas give 2.90072 by hand). While reading I did
+the arithmetic in my head for one step: a specialist at an infinitesimal share of a pure-AI firm at its best size has wage
+5/theta + log(1+m)(0.75 - 547/700) with p F/m = 1, which comes to about 2.9007; without the coordination term it is about 2.966.
+I also noticed that a single human firm of 2 coordinators and 5.13592 specialists with activity one is not at its own best size, which
+suggests an activity below one. No code had been run.
+
+7. CLOCK (from the command date)
+Tue Dec 29 13:26:16 PST 2026
+
+ADDED AFTER THE FIRST RUN (the lines above are unchanged)
+First run: main number 2.90072214 against 2.90072 (match under the frozen rule). Side miss: coordinator wage 1.36812 against 1.29801, and
+the human firm uses 2.69994 specialists against 5.13592. Diagnostics (code/diagnostics.py) then showed the cause: the frozen method
+(4b, 4d) put no staffing bound on a complete firm. Appendix E.1 prints one: a complete firm must fit within human supplies (size at most
+2/sc for coordinators, 12/ss for specialists), and E.2 says a binding staffing constraint takes its boundary condition. Our first recipe
+had 4.34 coordinators per firm at activity 0.46, which E.1 rules out. This bound was printed and I missed it when freezing; it was found
+after the side miss, so it is reported as a reading found after the run, beside the frozen one, never in its place.
+Second reading, added now: per-firm counts at most the supply of each kind (coders 6, writers 6, coordinators 2), in the solver and in the
+entry check; a kind whose staffing bound binds is paid the zero-profit residual of the firm (E.2 "boundary condition"). Everything else as
+frozen. Its numbers go in out/results.tsv with the prefix "bounded_" and are checked against the same printed targets.
+Tue Dec 29 13:29:07 PST 2026

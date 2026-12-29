@@ -1,0 +1,6 @@
+specialist wage at AI firms 2.90072216, price 0.20211207
+D1 activity one: specialists 5.13593, coordinator wage (marginal product) 1.50327, coordinator residual (profit/2) 1.29801, specialist MP wage 2.90072
+D2 activity one, AI allowed: specialists 5.13592, AI 0.00000, coordinator MP wage 1.50327
+D3 our frozen-reading recipe per firm (4.3 coordinators, more than the 2 that exist) [2.92705 2.92705 4.33646 0.     ], profit per input at printed wages 0.029837
+D3 entry search at printed wages, frozen reading WITHOUT the staffing bound (entrants may hold more coordinators than exist): largest gain per input 0.031371
+D4 entry search at printed wages WITH the staffing bound of E.1 (the paper's reading): largest gain per input 1.19e-06

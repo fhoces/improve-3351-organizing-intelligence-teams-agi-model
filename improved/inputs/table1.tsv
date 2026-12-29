@@ -1,0 +1,4 @@
+role	skill_coding	skill_writing	coordination	supply	source
+coder	9	1	0.75	6	Table 1, page 4
+writer	1	9	0.75	6	Table 1, page 4
+coordinator	1	1	0.97	2	Table 1, page 4

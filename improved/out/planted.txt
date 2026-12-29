@@ -1,0 +1,24 @@
+CAUGHT	P1 wrong first-order condition: marginal product without the coordination term log(1+m)(y* - z)	exit code 1	failed checks: 27
+    FAIL	specialist_wage	ours 3.567585964	printed 2.90072	band MISS, rounds to printed 5 decimals MISS	Table 4, minimal AGI; 2.90 in Section 2.3  [MAIN]
+    FAIL	baseline_specialist_wage	ours 4.402658978	printed 4.15	band MISS, rounds to printed 2 decimals MISS	Section 2.2 and Figure 2
+    FAIL	bounded_specialist_wage	ours 3.287663283	printed 2.90072	band MISS, rounds to printed 5 decimals MISS	Table 4, minimal AGI; 2.90 in Section 2.3
+    FAIL	bounded_baseline_specialist_wage	ours 4.402658984	printed 4.15	band MISS, rounds to printed 2 decimals MISS	Section 2.2 and Figure 2
+    FAIL	marginal product formula = finite difference of F	largest relative gap 6.34e-01
+CAUGHT	P2 wrong entry check: entrants searched among pure-AI firms only	exit code 1	failed checks: 10
+    FAIL	entry check finds profit when specialists are paid 2.5	largest gain per input 0.0000
+    FAIL	bounded entry check finds profit when coordinators are paid 1.2	largest gain per input 0.0000
+CAUGHT	P3 wrong aggregation over the 14 people: means over the three roles, unweighted	exit code 1	failed checks: 29
+    FAIL	specialist_wage	ours 3.092708422	printed 2.90072	band MISS, rounds to printed 5 decimals MISS	Table 4, minimal AGI; 2.90 in Section 2.3  [MAIN]
+    FAIL	minimal_agi_theta	ours 1.533333333	printed 1.685714286	band MISS, rounds to printed 12 decimals MISS	Appendix E.1 (59/35)
+    FAIL	bounded_specialist_wage	ours 3.092708484	printed 2.90072	band MISS, rounds to printed 5 decimals MISS	Table 4, minimal AGI; 2.90 in Section 2.3
+    FAIL	bounded_minimal_agi_theta	ours 1.533333333	printed 1.685714286	band MISS, rounds to printed 12 decimals MISS	Appendix E.1 (59/35)
+    FAIL	population means over each of the 14 people	people 14, theta 1.5333333333 vs 1.6857142857, coordination 0.8233333333 vs 0.7814285714
+CAUGHT	P4 wrong key in the staffing bound: the coordinator cap read from the coder supply (6, not 2)	exit code 1	failed checks: 8
+    FAIL	bounded_coordinator_wage	ours 1.368124338	printed 1.29801	band MISS, rounds to printed 5 decimals MISS	Table 4, minimal AGI; 1.30 in Section 2.3
+    FAIL	bounded_human firm fits within supplies	ours 2.168231	at most 1	staffing bound (E.1)
+CAUGHT	P5 boundary condition dropped: a kind at its staffing bound is paid its marginal product, not the zero-profit residual	exit code 1	failed checks: 8
+    FAIL	bounded_coordinator_wage	ours 1.503270544	printed 1.29801	band MISS, rounds to printed 5 decimals MISS	Table 4, minimal AGI; 1.30 in Section 2.3
+    FAIL	bounded_human firm breaks even at the computed wages	ours -0.0575	below 1e-6 in size	zero profit (E.2)
+CAUGHT	P6 wrong filter in the entry search: entrants never hire coordinators	exit code 1	failed checks: 7
+    FAIL	bounded entry check finds profit when coordinators are paid 1.2	largest gain per input 0.0000
+ALL PLANTED ERRORS CAUGHT

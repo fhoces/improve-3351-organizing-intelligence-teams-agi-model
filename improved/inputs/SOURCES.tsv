@@ -1,0 +1,3 @@
+file	public address	date	sha256	note
+table1.tsv	https://arxiv.org/abs/2611.05417 (version 1, Table 1, page 4)	2026-12-29	d59cec6dff0c7daeab86cb76bfe6ba4820f17678c7ae7aeabd8c3e969ecefe96	typed from the paper; the values are the authors assumptions
+parameters.tsv	https://arxiv.org/abs/2611.05417 (version 1, Section 2.1 pages 4 to 6, Appendix E.2 and E.5)	2026-12-29	84ad3f89dc7d2eb065d32a717477ae91351dec22f15f2358456aee68c60871a2	typed from the paper; the values are the authors assumptions

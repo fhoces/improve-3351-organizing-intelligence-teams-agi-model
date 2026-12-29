@@ -1,0 +1,9 @@
+name	value	source
+phi	1.75	Section 2.1, page 5 (phi = 7/4)
+compute_cost_r	1	Section 2.1, page 4
+outside_option	0.25	Section 2.1, page 4 (w = 1/4)
+demand_intercept	0.3	Section 2.1, page 6, P(Q) = 0.3 (1 - Q/(200 N))
+demand_scale	200	Section 2.1, page 6
+niche_N	1	Section 2.1, page 6
+human_only_price	0.3	Appendix E.2: without AI the deep demand price tends to 0.3
+e5_ai_task_skill	4	Appendix E.5, page 107 (between-firm path: task skills held at four)

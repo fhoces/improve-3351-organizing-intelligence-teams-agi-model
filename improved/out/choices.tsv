@@ -1,0 +1,11 @@
+choice	option taken	place in the paper
+deep-market price with AI	unit cost of the best pure-AI firm, found by numerical maximization of output per copy	Appendix E.2 (p = r / [theta G(y*)])
+human allocation	one finite recipe with fractional activity, plus infinitesimal shares in pure-AI firms or the outside option	Appendix E.2 (activity weights; minimize cost, maximize surplus), E.4
+solver	SLSQP, ftol 1e-15, 40 starts, seed 3351; best size by bounded scalar search, xatol 1e-12	not printed
+wages	price times full marginal product where the type works	Appendix E.2 (w = p D_yF)
+entry check	profit per input over all firms of the four kinds, 200 starts, pass below 1e-6	Appendix E.2 and E.6 (the paper reports below 1e-10)
+niche market	priced at the AI unit cost when a best-size AI firm fits	Appendix E.4
+human-only benchmark	price 0.3, same solver without AI; marginal products also at size exactly seven	Appendix E.2, E.3
+population means	weighted by the supplies of Table 1 over the 14 people	Appendix E.1
+between-firm threshold	root of 4 G(y) = 5 G(0.75), brentq, xtol 1e-14	Appendix E.5
+staffing bound (reading added after the first run)	second set of results, prefix bounded_: a complete firm holds at most the supply of each human kind, and a kind at its bound is paid the firm's zero-profit residual; the frozen reading had no bound	Appendix E.1 (size at most 12/ss and 2/sc) and E.2 (boundary condition)

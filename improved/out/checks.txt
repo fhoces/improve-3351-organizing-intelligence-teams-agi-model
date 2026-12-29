@@ -1,0 +1,70 @@
+== FROZEN READING ==
+PASS	specialist_wage	ours 2.90072214	printed 2.90072	band ok, rounds to printed 5 decimals ok	Table 4, minimal AGI; 2.90 in Section 2.3  [MAIN]
+FAIL	coordinator_wage	ours 1.368124296	printed 1.29801	band MISS, rounds to printed 5 decimals MISS	Table 4, minimal AGI; 1.30 in Section 2.3
+PASS	specialists_employed	ours 12	printed 12	count within 1e-6	Table 4
+PASS	coordinators_employed	ours 2	printed 2	count within 1e-6	Table 4
+PASS	employed_total	ours 14	printed 14	count within 1e-6	Section 2.3: all fourteen humans remain employed
+PASS	ai_firm_size	ours 7.00653575	printed 7.00654	band ok, rounds to printed 5 decimals ok	Appendix E.4
+PASS	ai_output_per_copy	ours 4.947750095	printed 4.94775	band ok, rounds to printed 5 decimals ok	Appendix E.4
+PASS	deep_price_unit_cost	ours 0.2021120673	printed 0.202112	band ok, rounds to printed 6 decimals ok	Appendix E.4
+FAIL	human_firm_specialists	ours 2.699942364	printed 5.13592	band MISS, rounds to printed 5 decimals MISS	Appendix E.4
+FAIL	specialists_in_ai_firms	ours 9.300057636	printed 6.86408	band MISS, rounds to printed 5 decimals MISS	Appendix E.4
+PASS	niche_ai_activity	ours 1.882464521	printed 1.88246	band ok, rounds to printed 5 decimals ok	Appendix E.4
+PASS	niche_output	ours 65.25862182	printed 65.259	band ok, rounds to printed 3 decimals ok	Table 4
+PASS	niche_internal_price	ours 0.2021120673	printed 0.202112	band ok, rounds to printed 6 decimals ok	Table 4
+PASS	niche_demand_price	ours 0.2021120673	printed 0.202112	band ok, rounds to printed 6 decimals ok	Table 4
+PASS	minimal_agi_theta	ours 1.685714286	printed 1.685714286	band ok, rounds to printed 12 decimals ok	Appendix E.1 (59/35)
+PASS	minimal_agi_ai_coordination	ours 0.7814285714	printed 0.7814285714	band ok, rounds to printed 12 decimals ok	Appendix E.1 (547/700)
+PASS	baseline_specialist_wage	ours 4.147711581	printed 4.15	band ok, rounds to printed 2 decimals ok	Section 2.2 and Figure 2
+PASS	baseline_coordinator_wage	ours 2.410216173	printed 2.41	band ok, rounds to printed 2 decimals ok	Section 2.2 and Figure 2
+PASS	baseline_firm_size	ours 7.006536	printed 7.00654	band ok, rounds to printed 5 decimals ok	Appendix E.3
+PASS	baseline_mp_specialist_size7	ours 13.82806889	printed 13.828	band ok, rounds to printed 3 decimals ok	Appendix E.3
+PASS	baseline_mp_coordinator_size7	ours 8.034082589	printed 8.034	band ok, rounds to printed 3 decimals ok	Appendix E.3
+PASS	between_firm_threshold	ours 0.8521009979	printed 0.852101	band ok, rounds to printed 8 decimals ok	Appendix E.5 (runner-up, Figure 8b)
+PASS	entry_gain_per_input	ours 5.13e-09	below 1e-6	entry check (paper: below 1e-10)
+PASS	baseline_entry_gain_per_input	ours 4.85e-09	below 1e-6	entry check (paper: below 1e-10)
+PASS	writer wage equals coder wage	2.900722143	2.90072214	symmetry
+PASS	coder wage equal in human firm and in AI firms	2.90072214	2.900722157	no gain from moving
+PASS	writer wage equal in human firm and in AI firms	2.900722143	2.900722157	no gain from moving
+PASS	human firm breaks even at the computed wages	ours 5.13e-09	below 1e-6 in size	zero profit (E.2)
+FAIL	human firm fits within supplies	ours 2.168231	at most 1	staffing bound (E.1); the frozen reading has no bound, so this is listed, not required
+PASS	wages fall with minimal AGI	specialists 4.14771 to 2.90072	coordinators 2.41022 to 1.36812	direction
+== READING ADDED AFTER THE FIRST RUN: staffing bound of Appendix E.1 ==
+PASS	bounded_specialist_wage	ours 2.900722117	printed 2.90072	band ok, rounds to printed 5 decimals ok	Table 4, minimal AGI; 2.90 in Section 2.3
+PASS	bounded_coordinator_wage	ours 1.298008485	printed 1.29801	band ok, rounds to printed 5 decimals ok	Table 4, minimal AGI; 1.30 in Section 2.3
+PASS	bounded_specialists_employed	ours 12	printed 12	count within 1e-6	Table 4
+PASS	bounded_coordinators_employed	ours 2	printed 2	count within 1e-6	Table 4
+PASS	bounded_employed_total	ours 14	printed 14	count within 1e-6	Section 2.3: all fourteen humans remain employed
+PASS	bounded_ai_firm_size	ours 7.00653575	printed 7.00654	band ok, rounds to printed 5 decimals ok	Appendix E.4
+PASS	bounded_ai_output_per_copy	ours 4.947750095	printed 4.94775	band ok, rounds to printed 5 decimals ok	Appendix E.4
+PASS	bounded_deep_price_unit_cost	ours 0.2021120673	printed 0.202112	band ok, rounds to printed 6 decimals ok	Appendix E.4
+FAIL	bounded_human_firm_specialists	ours 5.13592562	printed 5.13592	band ok, rounds to printed 5 decimals MISS	Appendix E.4
+FAIL	bounded_specialists_in_ai_firms	ours 6.86407438	printed 6.86408	band ok, rounds to printed 5 decimals MISS	Appendix E.4
+PASS	bounded_niche_ai_activity	ours 1.882464521	printed 1.88246	band ok, rounds to printed 5 decimals ok	Appendix E.4
+PASS	bounded_niche_output	ours 65.25862182	printed 65.259	band ok, rounds to printed 3 decimals ok	Table 4
+PASS	bounded_niche_internal_price	ours 0.2021120673	printed 0.202112	band ok, rounds to printed 6 decimals ok	Table 4
+PASS	bounded_niche_demand_price	ours 0.2021120673	printed 0.202112	band ok, rounds to printed 6 decimals ok	Table 4
+PASS	bounded_minimal_agi_theta	ours 1.685714286	printed 1.685714286	band ok, rounds to printed 12 decimals ok	Appendix E.1 (59/35)
+PASS	bounded_minimal_agi_ai_coordination	ours 0.7814285714	printed 0.7814285714	band ok, rounds to printed 12 decimals ok	Appendix E.1 (547/700)
+PASS	bounded_baseline_specialist_wage	ours 4.147711588	printed 4.15	band ok, rounds to printed 2 decimals ok	Section 2.2 and Figure 2
+PASS	bounded_baseline_coordinator_wage	ours 2.410216173	printed 2.41	band ok, rounds to printed 2 decimals ok	Section 2.2 and Figure 2
+PASS	bounded_baseline_firm_size	ours 7.006535933	printed 7.00654	band ok, rounds to printed 5 decimals ok	Appendix E.3
+PASS	bounded_baseline_mp_specialist_size7	ours 13.82806889	printed 13.828	band ok, rounds to printed 3 decimals ok	Appendix E.3
+PASS	bounded_baseline_mp_coordinator_size7	ours 8.034082589	printed 8.034	band ok, rounds to printed 3 decimals ok	Appendix E.3
+PASS	bounded_entry_gain_per_input	ours 3.8e-16	below 1e-6	entry check (paper: below 1e-10)
+PASS	bounded_baseline_entry_gain_per_input	ours -1.36e-09	below 1e-6	entry check (paper: below 1e-10)
+PASS	bounded_writer wage equals coder wage	2.900722365	2.900722117	symmetry
+PASS	bounded_coder wage equal in human firm and in AI firms	2.900722117	2.900722157	no gain from moving
+PASS	bounded_writer wage equal in human firm and in AI firms	2.900722365	2.900722157	no gain from moving
+PASS	bounded_human firm breaks even at the computed wages	ours 0	below 1e-6 in size	zero profit (E.2)
+PASS	bounded_human firm fits within supplies	ours 1.000000	at most 1	staffing bound (E.1)
+PASS	bounded_wages fall with minimal AGI	specialists 4.14771 to 2.90072	coordinators 2.41022 to 1.29801	direction
+PASS	marginal product formula = finite difference of F	largest relative gap 4.67e-09
+PASS	G(0.7500) numeric = closed form	2.7552893457 vs 2.7552893457
+PASS	G(0.7814) numeric = closed form	2.9351059884 vs 2.9351059884
+PASS	G(0.9000) numeric = closed form	3.9109484382 vs 3.9109484382
+PASS	best AI firm size = phi/(1-z) - 1	7.00653575 vs 7.00653595
+PASS	entry check finds profit when specialists are paid 2.5	largest gain per input 0.2990
+PASS	bounded entry check finds profit when coordinators are paid 1.2	largest gain per input 0.0280
+PASS	population means over each of the 14 people	people 14, theta 1.6857142857 vs 1.6857142857, coordination 0.7814285714 vs 0.7814285714
+MAIN NUMBER (frozen reading): MATCH; frozen reading checks: SOME FAIL; bounded reading checks: SOME FAIL; bounded reading wages and firm checks: PASS; formula tests: PASS

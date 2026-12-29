@@ -1,0 +1,80 @@
+name	value	note
+baseline_firm_size	7.006535999732203	human-only recipe, fractional activity
+baseline_activity	1.9981343135231295	
+baseline_specialist_wage	4.147711580762543	
+baseline_writer_wage	4.147711580762545	
+baseline_coordinator_wage	2.410216173387639	
+baseline_employed_total	14.0	
+baseline_entry_gain_per_input	4.846014934499522e-09	
+baseline_mp_specialist_size7	13.828068889336048	
+baseline_mp_coordinator_size7	8.034082588590728	
+minimal_agi_theta	1.6857142857142855	mean standalone competence of the 14 people
+minimal_agi_ai_coordination	0.7814285714285714	mean coordination of the 14 people
+ai_firm_size	7.006535749558687	
+ai_output_per_copy	4.947750094688831	
+deep_price_unit_cost	0.20211206727547767	
+human_firm_activity	0.46120557117732025	
+human_firm_size_per_unit_activity	10.190558522166953	
+human_firm_specialists	2.699942363831918	total over activity
+human_firm_coordinators	2.0	total over activity
+human_firm_ai_copies	0.0	total over activity
+specialists_in_ai_firms	9.300057636168082	
+specialist_wage	2.90072214010872	MAIN
+writer_wage	2.9007221428760372	
+coder_wage_in_human_firm	2.90072214010872	
+coder_wage_elsewhere	2.900722156948449	
+writer_wage_in_human_firm	2.9007221428760372	
+writer_wage_elsewhere	2.900722156948449	
+coordinator_wage_in_human_firm	1.3681242963342843	
+coordinator_wage_elsewhere	nan	
+coordinator_wage	1.3681242963342843	
+specialists_employed	12.0	
+coordinators_employed	2.0	
+employed_total	14.0	
+human_firm_profit_per_input	5.133492048595367e-09	zero profit of the human firm at the computed wages (added by the second check)
+human_firm_largest_share_of_supply	2.1682305299289824	per-firm count over supply, largest of the three kinds; above one breaks E.1 (added by the second check)
+entry_gain_per_input	5.1334924420949486e-09	
+niche_output	65.25862181634821	
+niche_internal_price	0.20211206727547767	
+niche_demand_price	0.20211206727547767	
+niche_ai_activity	1.8824645208841588	
+bounded_baseline_firm_size	7.006535933067573	human-only recipe, fractional activity
+bounded_baseline_activity	1.9981343325346475	
+bounded_baseline_specialist_wage	4.147711587993261	
+bounded_baseline_writer_wage	4.147711587993261	
+bounded_baseline_coordinator_wage	2.410216173475332	
+bounded_baseline_employed_total	14.0	
+bounded_baseline_entry_gain_per_input	-1.364271063775144e-09	
+bounded_baseline_mp_specialist_size7	13.828068889336048	
+bounded_baseline_mp_coordinator_size7	8.034082588590728	
+bounded_minimal_agi_theta	1.6857142857142855	mean standalone competence of the 14 people
+bounded_minimal_agi_ai_coordination	0.7814285714285714	mean coordination of the 14 people
+bounded_ai_firm_size	7.006535749558687	
+bounded_ai_output_per_copy	4.947750094688831	
+bounded_deep_price_unit_cost	0.20211206727547767	
+bounded_human_firm_activity	0.9999999999781158	
+bounded_human_firm_size_per_unit_activity	7.135925619712755	
+bounded_human_firm_specialists	5.135925619556591	total over activity
+bounded_human_firm_coordinators	2.0	total over activity
+bounded_human_firm_ai_copies	4.066343270586756e-17	total over activity
+bounded_specialists_in_ai_firms	6.864074380443409	
+bounded_specialist_wage	2.900722117298141	MAIN
+bounded_writer_wage	2.900722365101044	
+bounded_coder_wage_in_human_firm	2.900722117298141	
+bounded_coder_wage_elsewhere	2.900722156948449	
+bounded_writer_wage_in_human_firm	2.900722365101044	
+bounded_writer_wage_elsewhere	2.900722156948449	
+bounded_coordinator_wage_in_human_firm	1.2980084852072682	
+bounded_coordinator_wage_elsewhere	nan	
+bounded_coordinator_wage	1.2980084852072682	
+bounded_specialists_employed	12.0	
+bounded_coordinators_employed	2.0	
+bounded_employed_total	14.0	
+bounded_human_firm_profit_per_input	0.0	zero profit of the human firm at the computed wages (added by the second check)
+bounded_human_firm_largest_share_of_supply	1.0000000000218843	per-firm count over supply, largest of the three kinds; above one breaks E.1 (added by the second check)
+bounded_entry_gain_per_input	3.8029279885877514e-16	
+bounded_niche_output	65.25862181634821	
+bounded_niche_internal_price	0.20211206727547767	
+bounded_niche_demand_price	0.20211206727547767	
+bounded_niche_ai_activity	1.8824645208841588	
+between_firm_threshold	0.8521009979473805	
