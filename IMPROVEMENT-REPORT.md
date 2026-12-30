@@ -62,3 +62,7 @@ The first command exits with an error when the main number misses, a formula tes
 
 ## 9. Files
 `improved/code/`: `model.py` (the firm technology, marginal products, best AI firm, the human recipe with and without the staffing bound, wages and entry search) and `run_all.py` (the whole run). `improved/inputs/`: the two input files typed from the paper (`table1.tsv`, `parameters.tsv`) and `SOURCES.tsv`. `improved/test/`: the printed targets and the match rule (`check_targets.py`), formula tests, planted errors and diagnostics. `improved/out/`: results, checks, choices, planted errors and diagnostics. `improved/log/`: the note written before the first run (`frozen.txt`) and the checks of the first run (`run1.txt`).
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
