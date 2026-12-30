@@ -5,8 +5,8 @@
 | Study | Organizing Intelligence |
 | Authors | Alex Imas, Andrew Koh, Shane Legg, 2026 |
 | Version used | arXiv 2611.05417, version 1, 31 October 2026 (https://arxiv.org/abs/2611.05417) |
-| Census score before | 3 of 7: a theoretical model stated in full, with its assumptions, the parameters of its worked example and the method of solution printed; the authors published none of the code or result files that the paper names |
-| Census score after | 7 of 7: the worked example solved again by code of ours from the printed formulas and the authors' assumed values, and the main number matches; mark "the authors' assumptions as printed; our code" |
+| Census score before | 2 of 6: a theoretical model stated in full, with its assumptions, the parameters of its worked example and the method of solution printed; the authors published none of the code or result files that the paper names |
+| Census score after | 6 of 6: the worked example solved again by code of ours from the printed formulas and the authors' assumed values, and the main number matches; mark "the authors' assumptions as printed; our code" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 6.01 dollars at API list prices: 2.96 for the searches, the code and its checks and 3.05 for the second check and this repository |
